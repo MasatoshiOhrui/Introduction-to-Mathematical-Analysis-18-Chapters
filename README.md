@@ -1,3 +1,1 @@
-From elementary education mathematics to mathematical analysis applied to partial differential equations, 18 chapters.
-
-[Mathematical Analysis.pdf](https://github.com/user-attachments/files/36019074/Mathematical.Analysis.pdf)
+From elementary education mathematics to mathematical analysis applied to partial differential equations, 18 chapters. Use the translate function on your phone or PC.
